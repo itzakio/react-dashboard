@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+.dashboard-nav a {
+  @apply py-3;
+}
+
+.dashboard-nav a:hover {
+  @apply bg-gray-100 text-black;
+}
+
+.dashboard-nav a.active {
+  @apply bg-gray-400 text-black;
+}
